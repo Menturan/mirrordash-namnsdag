@@ -9,7 +9,8 @@
       "type": "integer",
       "default": 60,
       "title": "Update interval",
-      "description": "How often to check for a new day. The names are fetched once a day.",
+      "description": "How often to check for a new day.",
+      "help": "The names are fetched once a day.",
       "unit": "s"
     }
   },
